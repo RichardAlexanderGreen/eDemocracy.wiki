@@ -6,22 +6,22 @@ Use cases are listed under business process clients.
 Proposed high-level business process clients include:
 
 * [[Elections]]
-** [[Registrations]]
-** [[Jurisdictions]]
-** [[Ballots]]
-** [[Tallies]]
+  * [[Registrations]]
+  * [[Jurisdictions]]
+  * [[Ballots]]
+  * [[Tallies]]
 * [[Propositions]]
-** [[Concept Development]]
-*** [[RFI/RFP]]
-*** [[Discussion]]
-*** [[Ways And Means]]
+  * [[Concept Development]]
+    * [[RFI/RFP]]
+    * [[Discussion]]
+    * [[Ways And Means]]
 * [[Organization]]
-** [[Units]]
-** [[Assignments]]
+  * [[Units]]
+  * [[Assignments]]
 * [[Budgets]]
-** [[Budget Preparation]]
-** [[Cost Accounting]] -- Zero-based budgeting
-** [[Inventories]]
+  * [[Budget Preparation]]
+  * [[Cost Accounting]] -- Zero-based budgeting
+  * [[Inventories]]
 
 
 
