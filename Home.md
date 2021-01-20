@@ -1,0 +1,27 @@
+Welcome to the eDemocracy wiki!
+
+The purpose of this wiki is to record and evolve use case documents. 
+Use cases are listed under business process clients.
+
+Proposed high-level business process clients include:
+
+* [[Elections]]
+** [[Registrations]]
+** [[Jurisdictions]]
+** [[Ballots]]
+** [[Tallies]]
+* [[Propositions]]
+** [[Concept Development]]
+*** [[RFI/RFP]]
+*** [[Discussion]]
+*** [[Ways And Means]]
+* [[Organization]]
+** [[Units]]
+** [[Assignments]]
+* [[Budgets]]
+** [[Budget Preparation]]
+** [[Cost Accounting]] -- Zero-based budgeting
+** [[Inventories]]
+
+
+
