@@ -3,4 +3,4 @@
 **Assumptions**:
 * Public behavior may be regulated this way.
 * Government behavior may be regulated this way.
-* Private behavior may **not** be regulated this way. Systems of ethics should **not** be jurisdiction-related. See [[Universal Code of Behavior]]. In other words, no proposal affecting people's private behavior belongs on an "issue ballot". 
+* Private behavior may **not** be regulated this way. Ethics should **not** be jurisdiction-related. See [[Universal Code of Behavior]]. In other words, no proposal affecting people's private behavior belongs on an "issue ballot". 
