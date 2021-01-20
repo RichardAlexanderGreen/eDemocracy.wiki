@@ -1,0 +1,7 @@
+**Concept**: Every project or activity is funded by a specific ear-marked tax, subscription, or system of fees. Therefore, when a new project or activity is proposed (and approved to be placed on the ballot by representatives), and it requires a tax, it is placed on a "future tax ballot". Future Tax Ballots are sent to everyone who may be paying the tax. For example: If building-valuation is to be taxed to pay for fire-department services, every building owner will receive a future tax ballot. People who do not own buildings (e.g. tenants) will not. 
+
+**Assumptions**:
+* This idea assumes that we can readily identify future tax-payers. It seems obvious on the surface, after all, we eventually must determine who will receive the tax invoice. If we cannot readily identify the beneficiaries (customers) of a proposal, it should not have made it out of committee and onto the ballot. 
+* Projects or activities that will be supported by subscriptions or fees need not be placed on a "future tax ballot".
+* How the tax will be calculated must be stated. (e.g. a specific millage on property value, a millage on personal income, a head tax, ...)
+* See also: [[Fair Taxation]] - Income taxes make sense when citizens are hiring other citizens to provide a needed service. Property taxes make sense only when the government is providing a service or building infrastructure that protects or improves the value of property. 
