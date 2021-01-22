@@ -1,0 +1,1 @@
+**Concept**: Jurisdictions may contain smaller (lower) jurisdictions. Most are contained in a larger (higher) jurisdiction. Within a jurisdiction's administrative unit (administration and operations), a hierarchy of [[unit]] is expected.
