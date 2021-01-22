@@ -5,4 +5,5 @@ Our current voting system assures that the majority of voters are _mis-represent
 **Assumptions**:
 * The concept of voting-shares applies to all legislative questions.
 * For procedural questions the shares may be voted for or against or abstaining.
-* Seated representatives may assign their shares to proxies. (I think this is a bad idea in principle, but it might speed-up proceedings in some situations.)
+* It makes no sense for a representative to split his/her shares among alternative choices in this context.
+* Seated representatives may assign their shares to proxies. (I think this is a bad idea in principle, but it might speed-up proceedings in some situations.) Although the shares may be assigned to a proxy (for some limited purpose), the record will show any votes as being those of the representative, not the proxy.
