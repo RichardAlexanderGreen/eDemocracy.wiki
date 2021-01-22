@@ -1,1 +1,2 @@
-**Concept**: Jurisdictions may contain smaller (lower) jurisdictions. Most are contained in a larger (higher) jurisdiction. Within a jurisdiction's administrative unit (administration and operations), a hierarchy of [[unit]] is expected.
+**Concept**: Jurisdictions may contain smaller (lower) jurisdictions. Most are contained in a larger (higher) jurisdiction. Within a jurisdiction's administrative unit (administration and operations), a hierarchy of [[units]] is expected. The concept of organizational hierarchies is fundamental. We write about it here primarily to establish a local vocabulary - hoping to avoid confusion about what a term might mean in practice. 
+
