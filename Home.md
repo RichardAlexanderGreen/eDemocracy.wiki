@@ -15,7 +15,7 @@ Proposed high-level business process clients include:
   * [[Draft Democracy]]
 * [[Propositions]]
   * [[Concept Development]]
-    * [[RFI/RFP]]
+    * [[RFI/RFQ/RFP]] -- Asking potential providers for ideas, costs, proposals.
     * [[Discussion]]
     * [[Ways And Means]]
 * [[Organization]]
