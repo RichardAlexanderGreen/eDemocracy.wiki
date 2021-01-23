@@ -1,0 +1,1 @@
+**Concept**: A worker is an **actor** who knows how to perform one or more **roles** (assuming sufficient support). A worker is typically assigned to a single business [unit](https://github.com/RichardAlexanderGreen/eDemocracy/wiki/units). This concept is called "assignment" here. 
