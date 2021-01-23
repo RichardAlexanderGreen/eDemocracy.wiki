@@ -1,4 +1,4 @@
-**Concept**: In this context, we are writing about the government's administrative and operating units. These are the government's business units.
+**Concept**: In this context, we are writing about the government's administrative and operating units. These are the government's **business units**.
 
 The following terminology is borrowed from the [Simple English](https://github.com/RichardAlexanderGreen/ProgrammingInSimpleEnglish/wiki) business process language: 
 - A business **unit** assembles and supports **actors** who are capability of performing various **roles**. 
