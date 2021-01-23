@@ -23,8 +23,8 @@ Proposed high-level business process clients include:
   * [[Assignments]]
 * [[Budgets]]
   * [[Budget Preparation]] -- forecasting activity levels
-  * [[Cost Accounting]] -- resource quantities utilized by an activity 
-  * [[Inventories]] -- resources "on hand"
+  * [[Resource Accounting]] -- resource quantities utilized by an activity 
+  * [[Resource Banks]] -- resources "on hand" (inventories)
 
 
 
