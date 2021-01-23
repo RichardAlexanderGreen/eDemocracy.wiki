@@ -22,9 +22,9 @@ Proposed high-level business process clients include:
   * [[Units]]
   * [[Assignments]]
 * [[Budgets]]
-  * [[Budget Preparation]]
-  * [[Cost Accounting]] -- Zero-based budgeting
-  * [[Inventories]]
+  * [[Budget Preparation]] -- forecasting activity levels
+  * [[Cost Accounting]] -- resource quantities utilized by an activity 
+  * [[Inventories]] -- resources "on hand"
 
 
 
