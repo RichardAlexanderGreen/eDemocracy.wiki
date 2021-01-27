@@ -11,6 +11,7 @@ Proposed high-level business process clients include:
   * [[Ballots]]
   * [[Tallies]]
 * [[Representation]]
+  * [[Voting Shares]] - Representative vote "shares" equivalent to the population they represent.
   * [[Proportional Representation]]
   * [[Draft Democracy]]
 * [[Propositions]]
