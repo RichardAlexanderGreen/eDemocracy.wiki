@@ -19,6 +19,7 @@ Proposed high-level business process clients include:
     * [[Discussion]]
     * [[Ways And Means]]
   * [[Majority Rules]]
+    * [[Abstention]] and [[Absence]] are counted toward the majority.
 * [[Organization]]
   * [[Units]]
   * [[Assignments]]
