@@ -18,6 +18,7 @@ Proposed high-level business process clients include:
     * [[RFI/RFQ/RFP]] -- Asking potential providers for ideas, costs, proposals.
     * [[Discussion]]
     * [[Ways And Means]]
+  * [[Majority Rules]]
 * [[Organization]]
   * [[Units]]
   * [[Assignments]]
