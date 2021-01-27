@@ -1,6 +1,6 @@
 **Concept**: In a democracy, we must always acknowledge that there will always be a reactionary segment who will vote against almost everything that changes the status quo. That means that we can never expect unanimity on any question except perhaps adjournment. Nevertheless, we wish to avoid situations where a significant minority feels disaffected. If that minority is close to half the represented population, one can argue that the situation is not stable and will seem chaotic or arbitrary. For these reasons, we need to apply appropriate approval ratios or percentages to decisions affecting the public. But, in the interest of productivity, we might apply simple majority rules to decisions that only affect the representatives.
 
-**Rules**:
+**Suggested Rules**:
 * The decision to put a new service or project on the [[Future Tax Ballot]] will require a 75% (3 to 1) ratio of voted shares (or voting councilors). Setting a high hurdle prevents an excess of marginal proposals requesting tax increases.
 * A decision to continue an existing service or project (annual review) will require only a 50% ratio (a tie vote is equivalent to a 51% ratio).
 * A decision to move a proposition to the next stage for further evaluation will require a 60% ratio. (40% against will kill the proposition). This vote can only occur after the principle author has provided a written response to the committee's written questions.  
