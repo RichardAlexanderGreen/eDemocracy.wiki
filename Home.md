@@ -8,8 +8,8 @@ Proposed high-level business process clients include:
 * [[Elections]]
   * [[Registrations]]
   * [[Jurisdictions]]
-  * [[Ballots]]
-  * [[Tallies]]
+  * [[Ballots]] - questions: [[Representation Question]], [[Future Tax Question]], [[Regulation Question]]
+  * [[Tallies]] - sums and cross-sectional displays of sums
 * [[Representation]]
   * [[Voting Shares]] - Representative vote "shares" equivalent to the population they represent.
   * [[Proportional Representation]] - shares = (% of vote) * (population of jurisdiction)
