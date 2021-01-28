@@ -2,6 +2,6 @@
 
 **Assumptions**:
 * Public behavior may be regulated this way.
-* Private behavior may **not** be regulated this way. 
+* Private behavior shall **not** be regulated this way. 
   * Ethics should **not** be jurisdiction-related. See [[Universal Code of Behavior]]. 
   * Constitutionally, this kind of regulation should be a non-starter.
