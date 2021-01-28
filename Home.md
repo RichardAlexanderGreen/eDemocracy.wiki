@@ -6,8 +6,8 @@ Use cases are listed under business process clients.
 Proposed high-level business process clients include:
 
 * [[Elections]]
-  * [[Registrations]]
-  * [[Jurisdictions]]
+  * [[Registrations]] - all resident adults will receive a ballot in the mail
+  * [[Jurisdictions]] - related to postal-code boundaries (mitigates gerrymandering)
   * [[Ballots]] - questions: [[Representation Question]], [[Future Tax Question]], [[Regulation Question]]
   * [[Tallies]] - sums and cross-sectional displays of sums
 * [[Representation]]
