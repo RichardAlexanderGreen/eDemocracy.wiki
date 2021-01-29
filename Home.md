@@ -25,7 +25,7 @@ Proposed high-level business process clients include:
 * [[Organization]]
   * [[Units]]
   * [[Assignments]]
-* [[Budgets]]
+* [[Budgets]] - The primary product of a legislature is a budget. Policy is only effective when it is funded.
   * [[Budget Preparation]] -- forecasting activity levels
   * [[Resource Accounting]] -- record resource utilization at the job ticket, activity, and role levels. 
   * [[Resource Banks]] -- resources "on hand" (inventories)
