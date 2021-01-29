@@ -15,7 +15,7 @@ Proposed high-level business process clients include:
   * [[Proportional Representation]] - shares = (% of vote) * (population of jurisdiction)
   * [[Draft Democracy]] - Representatives are drafted at random from a pool of qualified residents.
   * [[Direct Democracy]] - New taxes and regulations require that a [[supermajority]] of citizens approve.
-* [[Propositions]]
+* [[Proposal]]
   * [[Concept Development]]
     * [[RFI/RFQ/RFP]] -- Asking potential providers for ideas, costs, proposals.
     * [[Discussion]]
